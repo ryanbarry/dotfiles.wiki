@@ -25,4 +25,7 @@ Receiving objects: 100% (206/206), 47.89 KiB | 2.28 MiB/s, done.
 Resolving deltas: 100% (107/107), done.
 From github.com:ryanbarry/dotfiles
  * [new branch]      master     -> origin/master
+ryan@mmxmbp ~ (master)> git checkout master
+Branch 'master' set up to track remote branch 'master' from 'origin'.
+Already on 'master'
 ```
