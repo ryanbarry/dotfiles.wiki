@@ -9,6 +9,7 @@ Copypasta:
 cd
 git init --separate-git-dir=dotfiles .
 git remote add -f -t \* origin git@github.com:ryanbarry/dotfiles.git
+git checkout master
 ```
 
 Example run:
